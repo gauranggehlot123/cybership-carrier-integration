@@ -1,0 +1,67 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      },
+      "Alert": {
+        "Code": "110971",
+        "Description": "Your invoice may vary from the displayed reference rates"
+      },
+      "TransactionReference": {
+        "CustomerContext": "cybership-rate-request"
+      }
+    },
+    "RatedShipment": {
+      "Service": {
+        "Code": "03",
+        "Description": ""
+      },
+      "RatedShipmentAlert": [
+        {
+          "Code": "110971",
+          "Description": "Your invoice may vary from the displayed reference rates"
+        }
+      ],
+      "BillingWeight": {
+        "UnitOfMeasurement": {
+          "Code": "LBS",
+          "Description": "Pounds"
+        },
+        "Weight": "1.0"
+      },
+      "TransportationCharges": {
+        "CurrencyCode": "USD",
+        "MonetaryValue": "11.30"
+      },
+      "ServiceOptionsCharges": {
+        "CurrencyCode": "USD",
+        "MonetaryValue": "0.00"
+      },
+      "TotalCharges": {
+        "CurrencyCode": "USD",
+        "MonetaryValue": "11.30"
+      },
+      "GuaranteedDelivery": {
+        "BusinessDaysInTransit": "5",
+        "DeliveryByTime": ""
+      },
+      "RatedPackage": {
+        "TransportationCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "11.30"
+        },
+        "ServiceOptionsCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "0.00"
+        },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "11.30"
+        },
+        "Weight": "1.0"
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "badRequest": {
+    "response": {
+      "errors": [
+        {
+          "code": "111210",
+          "message": "The requested service is unavailable between the selected locations."
+        }
+      ]
+    }
+  },
+  "unauthorized": {
+    "response": {
+      "errors": [
+        {
+          "code": "10401",
+          "message": "Invalid Authentication Information."
+        }
+      ]
+    }
+  },
+  "forbidden": {
+    "response": {
+      "errors": [
+        {
+          "code": "10403",
+          "message": "Access to this resource is forbidden."
+        }
+      ]
+    }
+  },
+  "rateLimited": {
+    "response": {
+      "errors": [
+        {
+          "code": "10429",
+          "message": "Rate limit exceeded. Please retry after some time."
+        }
+      ]
+    }
+  },
+  "serverError": {
+    "response": {
+      "errors": [
+        {
+          "code": "10500",
+          "message": "Internal server error. Please try again later."
+        }
+      ]
+    }
+  },
+  "multipleErrors": {
+    "response": {
+      "errors": [
+        {
+          "code": "111100",
+          "message": "Invalid ship from postal code."
+        },
+        {
+          "code": "111101",
+          "message": "Invalid ship to postal code."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "valid": {
+    "access_token": "eyJraWQiOiI2NGM0YjYyMC0yMmUyLTQ4YjEtOGI5My1kOGE4ZTBhMzkyMjYiLCJ0eXAiOiJKV1QiLCJhbGciOiJSUzM4NCJ9.test-token-payload",
+    "token_type": "Bearer",
+    "expires_in": "14399",
+    "status": "approved",
+    "issued_at": "1700000000000",
+    "client_id": "test-client-id"
+  },
+  "short_lived": {
+    "access_token": "short-lived-token-for-testing-refresh",
+    "token_type": "Bearer",
+    "expires_in": "1",
+    "status": "approved",
+    "issued_at": "1700000000000",
+    "client_id": "test-client-id"
+  },
+  "invalid_credentials": {
+    "response": {
+      "errors": [
+        {
+          "code": "10401",
+          "message": "ClientId/Secret is invalid or does not have access."
+        }
+      ]
+    }
+  }
+}
